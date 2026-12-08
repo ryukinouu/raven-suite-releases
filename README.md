@@ -9,6 +9,7 @@ and the files can also be downloaded by hand from [Releases](../../releases).
 | **Project**: your PSP's screen and sound in a window on your PC, over the USB cable | `PSP-Projector.exe` (Windows), `psp-projector.prx` (PSP plugin) | `project-v…` |
 | **Read**: stories from Archive of Our Own, offline on your PSP | `PSP-Journal.exe` (Windows), `EBOOT.PBP` / `PSPJournal.zip` (PSP reader) | `read-latest`, replaced with every new build |
 | **Connect**: multiplayer over the internet, through the USB cable | `PSP-Connect.exe` (Windows; the PSP files are inside it), with its source as a zip | `connect-v…` |
+| **Manage**: what is on your PSP's memory stick, and adding to it by dropping files in | `PSP-Manager.exe` (Windows) | `manage-v…` |
 
 Each file's SHA-256 checksum is shown next to it on its release page; Raven Suite checks it
 before installing.
